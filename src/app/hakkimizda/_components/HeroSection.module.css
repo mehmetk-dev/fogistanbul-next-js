@@ -246,6 +246,48 @@
   }
 }
 
+@media (min-width: 1201px) and (max-height: 800px) {
+  .heroSection {
+    height: auto;
+    min-height: 100vh;
+    padding-block: 120px 84px;
+  }
+
+  .heroGrid {
+    height: auto;
+    flex: 1;
+  }
+
+  .heroTitle {
+    font-size: clamp(2.5rem, min(5.1vw, 11vh), 5.5rem);
+  }
+
+  .heroSubtitle {
+    margin-top: 24px;
+    font-size: 1.125rem;
+  }
+
+  .heroVisual {
+    height: 420px;
+  }
+
+  .cubeScene {
+    height: 360px;
+    transform: rotateX(-10deg) rotateY(-10deg);
+  }
+
+  .scrollIndicator {
+    bottom: 20px;
+  }
+}
+
+@media (min-width: 1201px) and (max-height: 640px) {
+  .heroVisual {
+    height: 320px;
+    transform: scale(0.75);
+  }
+}
+
 @media (max-width: 1200px) {
   .heroSection {
     height: auto;

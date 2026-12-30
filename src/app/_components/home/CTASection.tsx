@@ -29,10 +29,10 @@ export default function CTASection() {
                     <a
                         href="tel:+905434062580"
                         className={styles.phoneLink}
-                        aria-label="Telefon ara: +90 (212) 555 00 00"
+                        aria-label="Telefon ara: +90 543 406 25 80"
                     >
                         <span className="material-symbols-outlined" aria-hidden="true">call</span>
-                        +90 (212) 555 00 00
+                        +90 543 406 25 80
                     </a>
                 </div>
             </div>

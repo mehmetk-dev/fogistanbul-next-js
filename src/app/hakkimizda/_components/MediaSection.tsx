@@ -6,8 +6,7 @@ export default function MediaSection() {
         <section className={styles.mediaSection}>
             <div className={styles.abstractGrid}></div>
             <div className={styles.mediaText}>
-                FOG ISTANBUL<br />
-                EST. 2025
+                FOG ISTANBUL
             </div>
         </section>
     );
