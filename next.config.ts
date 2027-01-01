@@ -93,6 +93,7 @@ const nextConfig: NextConfig = {
   // Redirects
   async redirects() {
     return [
+      { source: '/blog', destination: '/', permanent: false },
       {
         source: '/kullanim',
         destination: '/kullanim-sartlari',
