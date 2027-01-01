@@ -83,7 +83,6 @@ const Header = () => {
         { path: '/hakkimizda', label: 'Hakkımızda' },
         { path: '/hizmetler', label: 'Hizmetler', hasDropdown: true },
         { path: '/portfoy', label: 'Portföy' },
-        { path: '/blog', label: 'Blog' },
         { path: '/iletisim', label: 'İletişim' },
     ];
 
